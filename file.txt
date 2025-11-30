@@ -1,4 +1,15 @@
 A
 B
+<<<<<<< HEAD
 C
+<<<<<<< HEAD
 G
+=======
+=======
+X
+Y
+>>>>>>> hotfix
+E
+F
+>>>>>>> feature
+H
